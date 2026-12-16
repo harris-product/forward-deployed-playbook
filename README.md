@@ -13,7 +13,7 @@ These are the working templates I use when embedding with an enterprise customer
 | **1. Before site** | Arrive knowing what to look for and who to meet | [Discovery interview guide](1-before-site/discovery-interview-guide.md) · [Site survey](1-before-site/site-survey.md) |
 | **2. On site** | Understand how work actually happens, earn trust, find the first win | [First 30 days](2-on-site/first-30-days.md) · [Stakeholder map](2-on-site/stakeholder-map.md) · [IT/OT integration checklist](2-on-site/it-ot-integration-checklist.md) |
 | **3. Prototype** | Build with the customer, on their data, fast | [Prototype brief](3-prototype/prototype-brief.md) |
-| **4. Deploy** | Get to production without surprising anyone | [Deployment readiness](4-deploy/deployment-readiness.md) · [Postmortem](4-deploy/postmortem.md) |
+| **4. Deploy** | Get to production without surprising anyone | [Deployment readiness](4-deploy/deployment-readiness.md) · [Runbook](4-deploy/runbook.md) · [Postmortem](4-deploy/postmortem.md) |
 | **5. Feed back** | Turn one customer's lesson into product for all of them | [Field insight](5-feed-back/field-insight.md) |
 
 ## Principles
