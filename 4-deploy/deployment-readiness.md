@@ -20,7 +20,7 @@ Go/no-go review before production. Every "no" needs an owner and a date, or an e
 - [ ] Health & safety review completed where required
 
 ## Support
-- [ ] Runbook handed over
+- [ ] [Runbook](runbook.md) handed over and walked through on site
 - [ ] Support hours, escalation path and SLAs agreed
 - [ ] Hypercare period scheduled (we're on site or on call for the first 2 weeks)
 

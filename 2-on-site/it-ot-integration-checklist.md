@@ -33,7 +33,7 @@ Work through this with the customer's IT security team and controls engineers be
 - [ ] Who monitors the integration day to day, and how they're alerted
 - [ ] Support hours and escalation path
 - [ ] Change control: how updates to our software get approved and deployed
-- [ ] Documentation handed over: architecture, tag map, runbook
+- [ ] Documentation handed over: architecture, tag map, [runbook](../4-deploy/runbook.md)
 
 ## Sign-off
 | Area | Customer owner | Our owner | Approved (date) |
