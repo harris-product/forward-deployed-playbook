@@ -15,7 +15,7 @@ Go/no-go review before production. Every "no" needs an owner and a date, or an e
 - [ ] Data quality checks in place for every source
 
 ## Safety and control
-- [ ] Any write or control path approved through customer change control
+- [ ] Any write or control path approved through customer change control, with a [write access request](write-access-request.md) for each
 - [ ] Guardrails documented: limits, interlocks, approvals, audit log
 - [ ] Health & safety review completed where required
 
