@@ -4,7 +4,7 @@ Work through this with the customer's IT security team and controls engineers be
 
 ## Scope and principles
 - [ ] Assets and data points in scope listed, with criticality
-- [ ] **Read-only first.** Any write or control capability is out of scope until explicitly approved through the customer's change control
+- [ ] **Read-only first.** Any write or control capability is out of scope until explicitly approved through the customer's change control (see [write access request](../4-deploy/write-access-request.md))
 - [ ] Customer's safety systems (PLC interlocks, SIS, hardwired trips) stay the authority; our software never replaces them
 - [ ] Rollback plan: how to disconnect in under 5 minutes
 

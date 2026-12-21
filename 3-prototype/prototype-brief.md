@@ -13,7 +13,7 @@ One page, written with the people who'll use it. If it doesn't fit on one page, 
 | **Out of scope** | Be explicit |
 | **How we'll know it's useful** | A number, or a behaviour we'll observe |
 | **Risks** | Data quality, access, safety, change for the user |
-| **Read-only?** | If not, who approved writes, and what guardrails exist |
+| **Read-only?** | If not, link the approved [write access request](../4-deploy/write-access-request.md) |
 | **Timebox** | Default: 2 weeks |
 | **Review** | Where (at the place of work) and with whom |
 
