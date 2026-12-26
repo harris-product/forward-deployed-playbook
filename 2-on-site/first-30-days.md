@@ -25,7 +25,7 @@ The aim of the first month: understand how work really happens, earn the operato
 
 ## Week 4: Show, measure, decide
 - [ ] Demo to the operators first, then the sponsor, using their words and their numbers
-- [ ] Measure against the outcome agreed in week 1, even roughly
+- [ ] Measure against the outcome agreed in week 1, even roughly; the full check comes in the [value review](../5-feed-back/value-review.md) after go-live
 - [ ] Decide together: scale, change course, or stop
 - [ ] Write up at least one [field insight](../5-feed-back/field-insight.md) for the product team
 
