@@ -3,7 +3,7 @@
 Go/no-go review before production. Every "no" needs an owner and a date, or an explicit, signed acceptance of the risk.
 
 ## Value
-- [ ] Outcome and measure agreed with the sponsor, with a baseline measured
+- [ ] Outcome and measure agreed with the sponsor, with a baseline measured, and a [value review](../5-feed-back/value-review.md) booked for 30 and 90 days after go-live
 - [ ] Users trained, and at least one user champion per shift
 - [ ] Old process: retired, or running in parallel with an end date
 
